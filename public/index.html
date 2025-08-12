@@ -1,15 +1,48 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="es">
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta http-equiv="content-language" content="es">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="description" content="Humanómetro: registra tu perfil, responde preguntas y obtén diagnósticos personalizados.">
+    <meta name="robots" content="index,follow">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Humanómetro">
+    <meta property="og:title" content="Humanómetro">
+    <meta property="og:description" content="Registra tu perfil y obtén diagnósticos personalizados.">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="<%= BASE_URL %>favicon.ico">
+    <meta property="og:locale" content="es_ES">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Humanómetro">
+    <meta name="twitter:description" content="Registra tu perfil y obtén diagnósticos personalizados.">
+    <meta name="twitter:image" content="<%= BASE_URL %>favicon.ico">
+
+    <!-- Performance hints -->
+    <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin>
+    <link rel="dns-prefetch" href="https://www.gstatic.com">
+    <link rel="dns-prefetch" href="https://www.googleapis.com">
+
     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+    <link rel="apple-touch-icon" href="<%= BASE_URL %>favicon.ico">
+    <link rel="manifest" href="<%= BASE_URL %>manifest.webmanifest">
+    <link rel="canonical" href=""/>
+    <link rel="alternate" hreflang="es" href=""/>
+
     <title><%= htmlWebpackPlugin.options.title %></title>
   </head>
   <body>
     <noscript>
-      <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+      <strong>Lo sentimos, <%= htmlWebpackPlugin.options.title %> no funciona correctamente sin JavaScript activado. Por favor, habilítalo para continuar.</strong>
     </noscript>
     <div id="app"></div>
     <!-- built files will be auto injected -->
